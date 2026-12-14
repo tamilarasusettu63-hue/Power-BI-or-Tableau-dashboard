@@ -1,0 +1,4 @@
+Total Sales = SUM(fact_sales[Amount])
+Total Orders = COUNTROWS(fact_sales)
+Average Order = DIVIDE([Total Sales], [Total Orders])
+Total Quantity = SUM(fact_sales[Quantity])
